@@ -18,7 +18,7 @@ st.write("Upload a satellite or aerial image to detect ships.")
 # Load trained model
 @st.cache_resource
 def load_model():
-    return YOLO("best.pt")
+    return YOLO("best (2) (1).pt")
 
 model = load_model()
 
