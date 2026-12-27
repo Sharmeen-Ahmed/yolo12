@@ -1,6 +1,6 @@
 
 streamlit
-ultralytics==8.3.63
+git+https://github.com/sunsmarterjie/yolov12.git
 torch
 torchvision
 opencv-python-headless
