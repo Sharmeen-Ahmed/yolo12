@@ -1,6 +1,7 @@
 
 streamlit
 git+https://github.com/sunsmarterjie/yolov12.git
+huggingface-hub
 torch
 torchvision
 opencv-python-headless
